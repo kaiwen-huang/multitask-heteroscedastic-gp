@@ -131,16 +131,6 @@ Experiments generate:
 
 Results are organized by experiment ID (timestamp-based).
 
-## Development
-
-### Code Style
-- Python 3.7+
-- Following PEP 8 conventions
-- Type hints recommended for new code
-
-### Adding Custom Models
-Inherit from `TreatmentEffectModel` base class in `src/models/__init__.py`
-
 ## Dependencies
 
 - TensorFlow 2.6+
@@ -151,7 +141,3 @@ Inherit from `TreatmentEffectModel` base class in `src/models/__init__.py`
 ## Author Notes
 
 This implementation was developed for research in treatment effect estimation with flexible uncertainty quantification. The multitask framework allows modeling of related prediction tasks (e.g., different treatment arms) with shared information while maintaining task-specific heteroscedastic noise models.
-
-## License
-
-[Add your license here]
