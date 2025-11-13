@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Data (large files)
+data/results/
+data/synthetic/
+
+# Jupyter
+.ipynb_checkpoints/
